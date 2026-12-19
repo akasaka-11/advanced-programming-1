@@ -58,7 +58,7 @@ The error is expected: the demo tries to add an employee with a duplicate ID.
 === Company ===
 Error: employee with ID 2 already exists
 [1] Aliya, full-time, monthly salary: 450000.00
-[2] Timur, part-time, hourly rate: 2500.00, hours worked: 60.0
+[2] Aldiyar, part-time, hourly rate: 2500.00, hours worked: 60.0
 ```
 
 ### 4. Bank
